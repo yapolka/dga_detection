@@ -1,0 +1,88 @@
+{
+  "status": "FINAL_OPTIMIZATION_COMPLETE",
+  "recommended_strict_candidate": "F5_hpo_19",
+  "best_any": "F5_hpo_19",
+  "best_f5_diagnostic": "F5_hpo_19",
+  "best_f5_strict": "F5_hpo_19",
+  "best_f5_tail_guard": "F5_hpo_19",
+  "best_at_2fp": "F5_hpo_19",
+  "best_at_0fp": "F5_hard_5000",
+  "new_fits": 46,
+  "controls": [
+    "F2_xgboost_negative4",
+    "F4_xgboost_negative4",
+    "F5_xgboost_format16",
+    "F7_xgboost_format16",
+    "F7",
+    "F4",
+    "B0"
+  ],
+  "production_model": "v42_balanced",
+  "production_changed": false,
+  "calibration_opened": false,
+  "test_opened": false,
+  "acceptance_opened": false,
+  "pool_legit_scored": 300000,
+  "pool_dga_trained": 0,
+  "limitations": [
+    "Repeated tuning is not independent evaluation.",
+    "Tail guard is heuristic; sparse slices remain unverified.",
+    "Broad Context Guard remains unchanged for FQDN.",
+    "No deployment threshold selected. No new features or data acquisition.",
+    "HNM random control is size/weight matched, not source/format matched. Source cap may backfill; component cap never relaxed."
+  ],
+  "recommended_metrics": {
+    "0": {
+      "tp": 6137,
+      "fp": 0,
+      "tn": 274738,
+      "fn": 83863,
+      "fpr": 0.0,
+      "fpr_upper_95_iid": 1.090390095633042e-05,
+      "recall": 0.06818888888888888,
+      "precision": 1.0,
+      "negative_count": 274738,
+      "positive_count": 90000,
+      "fp_per_million_sample_domains": 0.0
+    },
+    "1": {
+      "tp": 14050,
+      "fp": 1,
+      "tn": 274737,
+      "fn": 75950,
+      "fpr": 3.6398314030094126e-06,
+      "fpr_upper_95_iid": 1.7266749398063e-05,
+      "recall": 0.15611111111111112,
+      "precision": 0.9999288306882073,
+      "negative_count": 274738,
+      "positive_count": 90000,
+      "fp_per_million_sample_domains": 2.7416940379121453
+    },
+    "2": {
+      "tp": 14864,
+      "fp": 2,
+      "tn": 274736,
+      "fn": 75136,
+      "fpr": 7.279662806018825e-06,
+      "fpr_upper_95_iid": 2.291544817844631e-05,
+      "recall": 0.16515555555555556,
+      "precision": 0.9998654648190501,
+      "negative_count": 274738,
+      "positive_count": 90000,
+      "fp_per_million_sample_domains": 5.4833880758242906
+    },
+    "3": {
+      "tp": 15232,
+      "fp": 3,
+      "tn": 274735,
+      "fn": 74768,
+      "fpr": 1.0919494209028237e-05,
+      "fpr_upper_95_iid": 2.8221758363637045e-05,
+      "recall": 0.16924444444444445,
+      "precision": 0.999803085001641,
+      "negative_count": 274738,
+      "positive_count": 90000,
+      "fp_per_million_sample_domains": 8.225082113736436
+    }
+  }
+}

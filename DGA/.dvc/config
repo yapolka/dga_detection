@@ -1,0 +1,5 @@
+[core]
+    remote = dga_storage
+    analytics = false
+['remote "dga_storage"']
+    url = ssh://ml@172.17.124.145/home/ml/dvc-storage

@@ -1,0 +1,18 @@
+{
+  "dga/__init__.py": "c17662a7b4568f5e69df29e555020b7b080aa312a35a854d6aedbdc6c48fbf59",
+  "dga/domain.py": "445ac7931a379ca1442a68783eb23526bdd1c8ac5a04ea9d52f2836ac9c6c229",
+  "dga/features.py": "10a78ac04fa701f31e0d2915e9ee89a5c1476a3b00f0c84dfa9f7e86a7f35586",
+  "dga/final.py": "419d6b67cf21d95a1a3b089ba014e3f9d526fb2f22ce0fee42cc97c57be04dc2",
+  "dga/psl.py": "527e726d04261509d8a45fd51482146b1e36b59ad92ff33e3f49f4d9a5dc3e06",
+  "dga/resources/PSL_LICENSE.md": "861de1e4992a7d28f1de25c73cd50d26a94779ebd749c0643fecfa56442c3429",
+  "dga/resources/psl.dat": "45e1acfd5fedea637662cb8075d54b62b9edbb8939795e5c05eaa09933939318",
+  "dga/v461_features.py": "5e0b4cd03596ed2b869ac8efeb15704c0d03727c1c57ac4148a8baf5903403ce",
+  "dga/v46_features.py": "ce7521e22be00e7b5b3868f1ddb9dfad2d9711b50f50a1833746791e9ce733ec",
+  "model/boundary.json": "c5f25f739b7017fc413af2563746b3221dcf9a1dd4619b9171054d58ef1a19e6",
+  "model/golden.json": "c1b41ec619a6884bf8f8bd27713cf9332d3d608908fe657e17b74a6392a0ef47",
+  "model/language.json": "47f573180c66cd4be4879f50676947fe1765bf7b7ce0888cc550567a2e2af104",
+  "model/manifest.json": "2582f42ed2ab425dcd4536805861dc8639f02e0149f0793087f283b0989b84ba",
+  "model/model.json": "99de0da8c1eb35444428bc96e4f5995e535df5607c421f972a2e2905b0cf25d4",
+  "model/old_feature_state.json": "a8d12158a9d8c4df582d13129b54f25af2a1a67964aeadbb261c3768d3b1751e",
+  "model/training_manifest.json": "790e372449375ab26bc3ed334f744360056ba065d8834a97f1038f64d299d451"
+}

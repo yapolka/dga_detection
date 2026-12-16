@@ -1,0 +1,26 @@
+{
+  "receipts": {
+    "v46": "8da485a86856f8fb1dfd95f173b27bdca345162b1a664873fa7495b525b3de34",
+    "v461": "305ad67d9dc45700954077820916bc1f7bc3b8a59e83806834d38c6e2455e5d7",
+    "v47": "dc5000d96533bbaa58fae0e1306f9af12db3f535ed01facda73a7d1b9dccb1cb",
+    "v48": "0d5b194c970b4abd28b77acac4dd2e810f89298e950b877b9d652a40159d45be"
+  },
+  "frozen_checksums_sha256": "bccef0261ba4faf4a46ea6c11cc4f30b60eeabf4ed0d22ea88c48a132b74250c",
+  "frozen_manifest_sha256": "ac74d16b20c1ec7da42d4d1b52c7f3693e4bc02858d0d8182eaf193a85d3eff3",
+  "model_sha256": "99de0da8c1eb35444428bc96e4f5995e535df5607c421f972a2e2905b0cf25d4",
+  "source_code": {
+    "dga/features.py": "10a78ac04fa701f31e0d2915e9ee89a5c1476a3b00f0c84dfa9f7e86a7f35586",
+    "dga/domain.py": "445ac7931a379ca1442a68783eb23526bdd1c8ac5a04ea9d52f2836ac9c6c229",
+    "dga/psl.py": "527e726d04261509d8a45fd51482146b1e36b59ad92ff33e3f49f4d9a5dc3e06",
+    "dga/resources/psl.dat": "45e1acfd5fedea637662cb8075d54b62b9edbb8939795e5c05eaa09933939318",
+    "dga/v46_features.py": "ce7521e22be00e7b5b3868f1ddb9dfad2d9711b50f50a1833746791e9ce733ec",
+    "dga/v461_features.py": "5e0b4cd03596ed2b869ac8efeb15704c0d03727c1c57ac4148a8baf5903403ce"
+  },
+  "report_origins": {
+    "final_metrics.json": "results/v48/details/F5_hpo_19.json",
+    "summary.json": "results/v48/summary.json",
+    "comparison.csv": "results/v48/comparison.csv",
+    "dataset_summary.json": "data/prepared/v455/frozen/reports/summary.json"
+  },
+  "policy": "Final research artifacts only; no protected evaluation content parsed."
+}
